@@ -25,7 +25,7 @@ ID 和 CG 的对应关系会通过 `Configs/CGTextures.json` 来存储
 ID 和立绘的对应关系会通过 `Configs/PortraitTextures.json` 来存储
 
 一般情况下只需要读取，不需要也不应该修改<br/>
-会在启动游戏时自动通过 `load_cg` 函数进行加载
+会在启动游戏时自动通过 `load_portraits` 函数进行加载
 
 ## 节点变量
 这些变量存储的是游戏内的节点<br/>
