@@ -1,0 +1,8 @@
+{
+  "label": "AutoLoad",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+	"description": "游戏运行时一直存在的全局管理节点，可以随时在 GDScript 中通过 `AutoLoad` 访问"
+  }
+}
